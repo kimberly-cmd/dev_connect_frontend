@@ -1,0 +1,13 @@
+.section {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  color: #999;
+  font-size: 13px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
