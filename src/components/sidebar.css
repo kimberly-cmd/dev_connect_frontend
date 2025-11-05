@@ -1,0 +1,66 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100%;
+  background: #5B4EFF;
+  transition: 0.3s ease;
+  overflow-y: auto;
+}
+
+.brand {
+  padding: 30px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.brand i {
+  font-size: 28px;
+  background: white;
+  color: #5B4EFF;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.sideMenu {
+  list-style: none;
+  padding: 20px 0;
+}
+
+.sideMenu li {
+  margin: 5px 15px;
+}
+
+.sideMenu li a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  border-radius: 12px;
+  transition: all 0.3s;
+  font-size: 15px;
+}
+
+.sideMenu li a:hover,
+.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+@media screen and (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+  }
+
+  .brand span,
+  .sideMenu li a span {
+    display: none;
+  }
+}
